@@ -11,10 +11,7 @@
 >Persistência de dados em arquivos texto<br/>
 >Noções de padronização<br />
 
-# Aula 1<br/>
-
-IDE Netbeans
-
+#IDE Netbeans<br/>
 
 Criando o primeiro projeto (Hello world)
 
