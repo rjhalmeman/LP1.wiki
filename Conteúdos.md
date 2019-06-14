@@ -13,7 +13,8 @@
 
 #IDE Netbeans<br/>
 
-Criando o primeiro projeto (Hello world)
+Criando o primeiro projeto (Hello world) - [Vídeo](https://github.com/rjhalmeman/LP1/blob/master/HelloWorldJava.mkv)<br/>
+
 
 
 Exemplos
